@@ -20,4 +20,8 @@ print filter(lambda x:x['age'] == 6, user_list)
 # 输出年纪大于18的人
 print filter(lambda x:x['age'] > 18, user_list)
 [{'age': 50, 'name': 'tom'}]
+
+# 只输出所有的年纪的字典
+In [19]: map(lambda x:{'age':x['age']}, user_list)
+Out[19]: [{'age': 18}, {'age': 6}, {'age': 50}, {'age': 15}]
 ```
